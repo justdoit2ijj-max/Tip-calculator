@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono&display=swap');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Green-400: hsl(172, 67%, 45%);
+    --Green-900: hsl(183, 100%, 15%);
+    --Grey-500: hsl(186, 14%, 43%);
+    --Grey-400: hsl(184, 14%, 56%);
+    --Grey-200: hsl(185, 41%, 84%);
+    --Grey-50: hsl(189, 47%, 97%);
+    --White: hsl(0, 100%, 100%);
+    --basic-size: 1.5rem;
+    --font-weight-700: 700;
+    --xs: 0.5rem;
+    --sm: 1rem;
+    --m: 1.5rem;
+    --l: 2rem;
+    --xl: 2.5rem;
+    --space-mono: 'Space Mono', sans-sarif
+}
+
+body {
+    background-color: var(--Grey-200);
+    height: 100vh;
+}
+
+main>img {
+    margin: var(--xl) auto;
+    display: block;
+}
+
+main section {
+    background-color: var(--Grey-50);
+    width: 100%;
+    height: max-content;
+    padding: var(--m) var(--sm);
+    border-top-left-radius: 1.5rem;
+    border-top-right-radius: 1.5rem;
+}
+
+.input label {
+    font-family: var(--space-mono);
+    color: var(--Grey-500);
+    font-size: var(--sm);
+    margin-bottom: var(--sm);
+}
+
+.input input {
+    width: 100%;
+    border: 0;
+    height: var(--xl);
+    color: var(--Green-900);
+    font-family: var(--space-mono);
+    font-size: var(--l);
+    font-weight: var(--font-weight-700);
+    text-align: end;
+}
+
+.input input::placeholder {
+    color: var(--Grey-400);
+}
+
+.input input::-webkit-inner-spin-button,
+.input input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.input-container {
+    position: relative;
+}
+
+.input-container::before {
+    position: absolute;
+    content: url(images/icon-dollar.svg);
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.input p,
+.noofpeople {
+    color: var(--Grey-400);
+    font-family: var(--space-mono);
+    font-size: var(--sm);
+}
+
+.button-container {
+    width: 100%;
+    height: max-content;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: var(--sm);
+    margin: var(--m) 0;
+}
+
+.btn {
+    background-color: var(--Green-900);
+    border-radius: var(--xs);
+    text-align: center;
+    color: var(--White);
+    font-family: var(--space-mono);
+    font-weight: var(--font-weight-700);
+    border: 0;
+    padding: 10px 0;
+    font-size: var(--m);
+}
+
+.custom-btn {
+    background-color: var(--White);
+    text-align: end;
+}
+
+.custom-btn:focus,
+.output input:focus,
+.input input:focus {
+    outline: 0;
+}
+
+.custom-btn::placeholder {
+    columns: var(--Green-900);
+    font-family: var(--space-mono);
+    font-size: var(--m);
+}
+
+.custom-btn::-webkit-inner-spin-button,
+.custom-btn::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.sec-input-container {
+    position: relative;
+    margin-bottom: var(--sm);
+}
+
+.sec-input-container::before {
+    content: url(images/icon-person.svg);
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.output {
+    border-radius: var(--sm);
+    background-color: var(--Green-900);
+    padding: var(--l) var(--sm);
+    display: flex;
+    flex-direction: column;
+    gap: var(--l);
+}
+
+.output input {
+    width: 100%;
+    border: 0;
+    height: var(--xl);
+    background-color: var(--Green-900);
+    text-align: end;
+    color: var(--Green-400);
+    font-family: var(--space-mono);
+    font-size: var(--l);
+    font-weight: var(--font-weight-700);
+}
+
+.output input::-webkit-inner-spin-button,
+.output input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.output input::placeholder {
+    color: var(--Green-400);
+    font-family: var(--space-mono);
+    font-size: var(--l);
+    font-weight: var(--font-weight-700);
+}
+
+.th-input-container {
+    position: relative;
+}
+
+.output label {
+    position: absolute;
+    left: 10px;
+    top: 0;
+}
+
+.output-label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    color: var(--Grey-50);
+    font-family: var(--space-mono);
+    line-height: 1;
+    font-weight: 600;
+    font-size: var(--sm);
+}
+
+.output-label span {
+    color: var(--Grey-400);
+    font-size: 0.75rem;
+}
+
+.output button {
+    width: 100%;
+    border: 0;
+    border-radius: var(--xs);
+    background-color: var(--Green-400);
+    color: var(--Green-900);
+    font-family: var(--space-mono);
+    padding: 10px;
+    font-weight: var(--font-weight-700);
+    font-size: var(--m);
+}
+@media screen and (width >= 53.125rem) {
+    body {
+        display: flex;
+        justify-content: center;
+    }
+    main section {
+        width: 70vw;
+        display: flex;
+        gap: var(--m);
+        border-radius: var(--sm);
+    }
+    .output {
+        width: 100%;
+    }
+    .first {
+        margin-top: 5vh;
+    }
+    .second {
+        margin-bottom: 15vh;
+    }
+}
